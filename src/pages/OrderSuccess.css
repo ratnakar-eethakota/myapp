@@ -1,0 +1,14 @@
+.success-page {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #e0f7fa;
+}
+
+.success-page h2 {
+  color: #4caf50;
+}
+
+.success-page p {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}

@@ -1,0 +1,33 @@
+.login-page {
+  height: 75vh;
+  background: linear-gradient(135deg, #ffcc70, #ff8c00);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  color: #333;
+}
+
+.login-page input {
+  padding: 0.8rem;
+  width: 250px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.login-page button {
+  padding: 0.8rem 1.5rem;
+  background-color: #ff6a00;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.login-page button:hover {
+  background-color: #e05a00;
+}
